@@ -64,14 +64,6 @@ Open `Telco_Churn_Analysis.ipynb` and run all cells.
 4. Use targeted save offers for high monthly-charge customers.
 5. Review the tenure-contract matrix monthly.
 
-## LinkedIn Project Post
-
-Tag `@Datheon` and include the repository URL:
-
-```text
-Completed Task 3 of the Datheon Data Analytics & Power BI Internship.
-Analyzed 7,043 telecom customers to measure cohort retention and churn drivers.
-
 Key findings:
 - Overall churn: 26.54%
 - Month-to-month contract churn: 42.71%
