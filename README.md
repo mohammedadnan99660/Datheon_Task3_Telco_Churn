@@ -81,3 +81,25 @@ Repository: https://github.com/mohammedadnan99660/Datheon_Task3_Telco_Churn
 
 #DataAnalytics #CustomerChurn #Python #PowerBI @Datheon
 ```
+
+## Completed Deliverables
+
+- `Telco_Churn_Analysis.ipynb` — reusable Python analysis notebook
+- `cohort_retention_matrix.csv` — tenure cohort × contract retention/churn matrix
+- `cohort_churn_heatmap.png` — visual churn heatmap
+- `churn_probability_test_scores.csv` — held-out-customer churn probabilities
+- `Task3_Churn_Analysis_Report.pdf` — executive report with findings and recommendations
+- `contract_churn.csv` — contract-level churn analysis
+- `payment_churn.csv` — payment-method churn analysis
+- `high_risk_segments.csv` — internet service × tech support risk segments
+- `generate_task3_artifacts.py` — reproducible report and model generation script
+
+## Churn Probability Model
+
+A logistic regression model was trained on 75% of customers and evaluated on 25% held-out customers.
+
+- Model accuracy: **78.8%**
+- ROC-AUC: **0.840**
+- Baseline churn rate: **26.54%**
+
+The model uses tenure, monthly charges, contract, payment method, internet service, tech support, online security, partner, and dependent status.
